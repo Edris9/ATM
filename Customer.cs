@@ -14,14 +14,13 @@ namespace ATM
         int Pin;
         double Balance;
 
-        public Customer(string Name, String LastName, String CardNumber, int Pin, double Balance)
+        public Customer(string CardNumber, int Pin, string Name, string LastName, double Balance)
         {
-            this .Name = Name;
-            this .LastName = LastName;
-            this .CardNumber = CardNumber;
-            this .Pin = Pin;
-            this .Balance = Balance;
-
+            this.CardNumber = CardNumber;
+            this.Pin = Pin;
+            this.Name = Name;
+            this.LastName = LastName;
+            this.Balance = Balance;
         }
         // Geter
         public String GetName() 
